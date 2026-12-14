@@ -1,7 +1,7 @@
 {
   "name": "PT Nuvio Türkçe",
   "version": "1.1.0",
-  "description": "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (285). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
+  "description": "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (286). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
   "author": "ptmy53",
   "scrapers": [
     {
@@ -347,7 +347,7 @@
     {
       "id": "4khdhub",
       "name": "4KHDHub",
-      "version": "1.0.7",
+      "version": "1.1.0",
       "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/4khdhub.js",
       "supportedTypes": [
         "movie",
@@ -370,7 +370,7 @@
       "id": "ace",
       "name": "Ace",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -988,7 +988,7 @@
       "id": "beckman",
       "name": "Beckman",
       "description": "Anime",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -1067,7 +1067,7 @@
       "id": "bogard",
       "name": "Bogard",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -1193,7 +1193,7 @@
       "id": "clover",
       "name": "Clover",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -1213,7 +1213,7 @@
       "id": "crocodile",
       "name": "Crocodile",
       "description": "Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
@@ -2033,7 +2033,7 @@
       "id": "dizipal-alternatif",
       "name": "Dizipal Alternatif",
       "description": "Dizipal ikinci adresi, dizi ve filmler",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -2056,7 +2056,7 @@
       "id": "dizipalhub",
       "name": "DiziPalHub",
       "description": "DiziPal Orjinal yabancı dizi arşivi",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "tv"
@@ -2284,7 +2284,7 @@
       "id": "doflamingo",
       "name": "Doflamingo",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -2304,7 +2304,7 @@
       "id": "dragon",
       "name": "Dragon",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -2384,7 +2384,7 @@
       "id": "enel",
       "name": "Enel",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -2771,7 +2771,7 @@
       "id": "fujitora",
       "name": "Fujitora",
       "description": "Anime",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -2830,30 +2830,10 @@
       ]
     },
     {
-      "id": "garling",
-      "name": "Garling",
-      "description": "Film • Dizi",
-      "version": "1.14.646",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://izlelan.com/providers/garling.js",
-      "enabled": true,
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ]
-    },
-    {
       "id": "garp",
       "name": "Garp",
       "description": "Film",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
@@ -2872,13 +2852,33 @@
       "id": "gorosei",
       "name": "Gorosei",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
       "filename": "https://izlelan.com/providers/gorosei.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
+      "id": "hancock",
+      "name": "Hancock",
+      "description": "Film • Dizi",
+      "version": "1.14.656",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://izlelan.com/providers/hancock.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3110,30 +3110,10 @@
       ]
     },
     {
-      "id": "hiriluk",
-      "name": "Hiriluk",
-      "description": "Film • Dizi",
-      "version": "1.14.646",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://izlelan.com/providers/hiriluk.js",
-      "enabled": true,
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ]
-    },
-    {
       "id": "imu",
       "name": "Imu",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -3250,7 +3230,7 @@
       "id": "jinbe",
       "name": "Jinbe",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -3270,7 +3250,7 @@
       "id": "joyboy",
       "name": "JoyBoy",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -3290,7 +3270,7 @@
       "id": "kaido",
       "name": "Kaido",
       "description": "Anime",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -3310,7 +3290,7 @@
       "id": "kalgara",
       "name": "Kalgara",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -3350,7 +3330,7 @@
       "id": "katakuri",
       "name": "Katakuri",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -3369,14 +3349,14 @@
     {
       "id": "kmmovies",
       "name": "KMMovies",
-      "version": "1.2.8",
+      "version": "1.3.1",
       "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/kmmovies.js",
       "supportedTypes": [
         "movie",
         "tv"
       ],
       "enabled": true,
-      "hasSettings": false,
+      "hasSettings": true,
       "formats": [
         "mkv",
         "mp4"
@@ -3387,6 +3367,26 @@
       ],
       "description": "",
       "author": ""
+    },
+    {
+      "id": "koby",
+      "name": "Koby",
+      "description": "Film • Dizi",
+      "version": "1.14.656",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://izlelan.com/providers/koby.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
     },
     {
       "id": "plugin.kool",
@@ -3631,7 +3631,7 @@
       "id": "kuma",
       "name": "Kuma",
       "description": "Anime",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -3651,7 +3651,7 @@
       "id": "kuzan",
       "name": "Kuzan",
       "description": "Film",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
@@ -3690,7 +3690,7 @@
       "id": "law",
       "name": "Law",
       "description": "Anime",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -3762,7 +3762,7 @@
       "id": "lili",
       "name": "Lili",
       "description": "Anime",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -3797,6 +3797,26 @@
         "mp4"
       ],
       "enabled": true
+    },
+    {
+      "id": "lucci",
+      "name": "Lucci",
+      "description": "Anime",
+      "version": "1.14.656",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://izlelan.com/providers/lucci.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
     },
     {
       "id": "m3u",
@@ -3845,7 +3865,7 @@
       "id": "marco",
       "name": "Marco",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -3865,7 +3885,7 @@
       "id": "mihawk",
       "name": "Mihawk",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -4092,7 +4112,7 @@
         "tv"
       ],
       "enabled": true,
-      "hasSettings": false,
+      "hasSettings": true,
       "formats": [
         "mkv",
         "mp4"
@@ -4152,7 +4172,7 @@
       "id": "noland",
       "name": "Noland",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -4832,7 +4852,7 @@
       "id": "rayleigh",
       "name": "Rayleigh",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -4892,7 +4912,7 @@
       "id": "roger",
       "name": "Roger",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -4932,7 +4952,7 @@
       "id": "ryuma",
       "name": "Ryuma",
       "description": "Film",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
@@ -4951,7 +4971,7 @@
       "id": "saul",
       "name": "Saul",
       "description": "Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
@@ -5056,7 +5076,7 @@
       "id": "sengoku",
       "name": "Sengoku",
       "description": "Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
@@ -5146,7 +5166,7 @@
       "id": "shanks",
       "name": "Shanks",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -5166,7 +5186,7 @@
       "id": "shiki",
       "name": "Shiki",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -5471,7 +5491,7 @@
       "id": "teach",
       "name": "Teach",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -5526,26 +5546,6 @@
         "m3u8"
       ],
       "enabled": true
-    },
-    {
-      "id": "toki",
-      "name": "Toki",
-      "description": "Film • Dizi",
-      "version": "1.14.646",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://izlelan.com/providers/toki.js",
-      "enabled": true,
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ]
     },
     {
       "id": "toruko",
@@ -5685,7 +5685,7 @@
       "id": "turkdizi",
       "name": "TurkDizi",
       "description": "Test Aşamasında",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -5884,7 +5884,7 @@
       "id": "urouge",
       "name": "Urouge",
       "description": "Film • Dizi",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -6062,6 +6062,26 @@
       "author": ""
     },
     {
+      "id": "vivi",
+      "name": "Vivi",
+      "description": "Anime",
+      "version": "1.14.656",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://izlelan.com/providers/vivi.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
       "id": "vixsrc",
       "name": "VixSrc",
       "version": "1.0.4",
@@ -6106,7 +6126,7 @@
       "id": "webdramaturkey",
       "name": "WebDramaTurkey",
       "description": "Çin ve Kore dizi ve filmleri, donghua",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "onrcvndev",
       "supportedTypes": [
         "movie",
@@ -6890,7 +6910,7 @@
       "id": "xebec",
       "name": "Xebec",
       "description": "Film",
-      "version": "1.14.646",
+      "version": "1.14.656",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
