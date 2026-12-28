@@ -1,7 +1,7 @@
 {
   "name": "PT Nuvio Türkçe",
   "version": "1.1.0",
-  "description": "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (294). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
+  "description": "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (305). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
   "author": "ptmy53",
   "scrapers": [
     {
@@ -302,7 +302,7 @@
     {
       "id": "aoneroom",
       "name": "123Movies",
-      "version": "1.1.0",
+      "version": "1.3.0",
       "description": "aoneroom altyapısı; 1080p'ye kadar MP4, SRT altyazı",
       "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/aoneroom.js",
       "supportedTypes": [
@@ -370,13 +370,13 @@
       "id": "ace",
       "name": "Ace",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/ace.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/ace.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -424,6 +424,47 @@
         "mp4"
       ],
       "enabled": true
+    },
+    {
+      "id": "anihub",
+      "name": "AniHub",
+      "description": "Anime",
+      "version": "1.0.1",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "movie",
+        "series",
+        "tv"
+      ],
+      "filename": "https://nuvio.jasoelys.workers.dev/providers/anihub.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anikare",
+      "name": "AniKare",
+      "description": "Anime",
+      "version": "1.0.0",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "movie",
+        "series",
+        "tv"
+      ],
+      "filename": "https://nuvio.jasoelys.workers.dev/providers/anikare.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
     },
     {
       "id": "animecix",
@@ -988,13 +1029,13 @@
       "id": "beckman",
       "name": "Beckman",
       "description": "Anime",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/beckman.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/beckman.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -1067,13 +1108,13 @@
       "id": "bogard",
       "name": "Bogard",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/bogard.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/bogard.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -1087,13 +1128,33 @@
       "id": "bonclay",
       "name": "BonClay",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/bonclay.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/bonclay.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
+      "id": "buggy",
+      "name": "Buggy",
+      "description": "Film • Dizi",
+      "version": "1.14.677",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://izlelan.com/providers/r/1.14.677/buggy.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -1213,13 +1274,13 @@
       "id": "clover",
       "name": "Clover",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/clover.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/clover.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -1233,12 +1294,12 @@
       "id": "crocodile",
       "name": "Crocodile",
       "description": "Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/crocodile.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/crocodile.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -2304,13 +2365,13 @@
       "id": "doflamingo",
       "name": "Doflamingo",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/doflamingo.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/doflamingo.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -2324,13 +2385,13 @@
       "id": "dragon",
       "name": "Dragon",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/dragon.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/dragon.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -2404,13 +2465,13 @@
       "id": "enel",
       "name": "Enel",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/enel.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/enel.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -2767,37 +2828,16 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "framextv",
-      "name": "FrameX TV",
-      "version": "1.2.0",
-      "description": "FrameX TV API; direct kaynaklar önce, düşük çözünürlükler filtreli, codec/bitrate/boyut zenginleştirme, çok dilli VTT altyazı",
-      "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/framextv.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": true,
-      "hasSettings": false,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "contentLanguage": [
-        "en"
-      ],
-      "author": ""
-    },
-    {
       "id": "fujitora",
       "name": "Fujitora",
       "description": "Anime",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/fujitora.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/fujitora.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -2853,12 +2893,12 @@
       "id": "garp",
       "name": "Garp",
       "description": "Film",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
       ],
-      "filename": "https://izlelan.com/providers/garp.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/garp.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -2872,13 +2912,13 @@
       "id": "gorosei",
       "name": "Gorosei",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/gorosei.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/gorosei.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -2892,13 +2932,32 @@
       "id": "hancock",
       "name": "Hancock",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/hancock.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/hancock.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
+      "id": "hawkins",
+      "name": "Hawkins",
+      "description": "Film",
+      "version": "1.14.677",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://izlelan.com/providers/r/1.14.677/hawkins.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3133,13 +3192,13 @@
       "id": "imu",
       "name": "Imu",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/imu.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/imu.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3247,16 +3306,16 @@
       ]
     },
     {
-      "id": "jinbe",
-      "name": "Jinbe",
+      "id": "joyboy",
+      "name": "JoyBoy",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/jinbe.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/joyboy.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3267,29 +3326,33 @@
       ]
     },
     {
-      "id": "joyboy",
-      "name": "JoyBoy",
-      "description": "Film • Dizi",
-      "version": "1.14.666",
-      "author": "izlelan",
+      "id": "justbox",
+      "name": "JustBox",
+      "version": "1.7.2",
+      "author": "Eclipsia",
+      "description": "MovieBox altyapısı; film ve dizi, 2160p'ye kadar, çoklu ses ve altyazı",
+      "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/justbox.js",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/joyboy.js",
       "enabled": true,
-      "contentLanguage": [
-        "tr"
-      ],
+      "hasSettings": true,
       "formats": [
+        "mp4",
         "m3u8",
-        "mp4"
+        "mpd"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "bn"
       ]
     },
     {
       "id": "justnet",
       "name": "JustNet",
-      "version": "1.0.3",
+      "version": "1.0.7",
       "description": "NetMirror  TMDB ID ile film ve dizi akışları (720p+), çoklu dilde ses varyantları ve kaynakta varsa altyazılar",
       "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/justnet.js",
       "supportedTypes": [
@@ -3312,13 +3375,13 @@
       "id": "kaido",
       "name": "Kaido",
       "description": "Anime",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/kaido.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/kaido.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3332,13 +3395,13 @@
       "id": "kalgara",
       "name": "Kalgara",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/kalgara.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/kalgara.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3372,13 +3435,13 @@
       "id": "katakuri",
       "name": "Katakuri",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/katakuri.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/katakuri.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3391,7 +3454,7 @@
     {
       "id": "kmmovies",
       "name": "KMMovies",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/kmmovies.js",
       "supportedTypes": [
         "movie",
@@ -3414,13 +3477,13 @@
       "id": "koby",
       "name": "Koby",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/koby.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/koby.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3697,13 +3760,13 @@
       "id": "kuma",
       "name": "Kuma",
       "description": "Anime",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/kuma.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/kuma.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3717,12 +3780,12 @@
       "id": "kuzan",
       "name": "Kuzan",
       "description": "Film",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
       ],
-      "filename": "https://izlelan.com/providers/kuzan.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/kuzan.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3756,13 +3819,13 @@
       "id": "law",
       "name": "Law",
       "description": "Anime",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/law.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/law.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3828,13 +3891,13 @@
       "id": "lili",
       "name": "Lili",
       "description": "Anime",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/lili.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/lili.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3848,13 +3911,13 @@
       "id": "loki",
       "name": "Loki",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/loki.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/loki.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3888,13 +3951,13 @@
       "id": "lucci",
       "name": "Lucci",
       "description": "Anime",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/lucci.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/lucci.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3948,16 +4011,36 @@
       ]
     },
     {
-      "id": "marco",
-      "name": "Marco",
-      "description": "Film • Dizi",
-      "version": "1.14.666",
+      "id": "magellan",
+      "name": "Magellan",
+      "description": "Anime",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/marco.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/magellan.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
+      "id": "marco",
+      "name": "Marco",
+      "description": "Film • Dizi",
+      "version": "1.14.677",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://izlelan.com/providers/r/1.14.677/marco.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -3971,13 +4054,13 @@
       "id": "mihawk",
       "name": "Mihawk",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/mihawk.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/mihawk.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -4238,13 +4321,13 @@
       "id": "newgate",
       "name": "Newgate",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/newgate.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/newgate.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -4258,13 +4341,13 @@
       "id": "noland",
       "name": "Noland",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/noland.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/noland.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -4297,9 +4380,9 @@
     {
       "id": "nuvio-tr-hd",
       "name": "Nuvio TR HD",
-      "version": "2.0.6",
+      "version": "2.0.13",
       "description": "Film ve diziler için online yayın, MP4/MKV indirme ve Türkçe/İngilizce altyazı seçenekleri.",
-      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd.js?v=2.0.6",
+      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd.js?v=2.0.13",
       "supportedTypes": [
         "movie",
         "tv"
@@ -4325,9 +4408,9 @@
     {
       "id": "nuvio-tr-hd-anime",
       "name": "Nuvio TR HD · Anime",
-      "version": "2.0.6",
+      "version": "2.0.13",
       "description": "Anime filmleri ve bölümleri için farklı kalitelerde kaynaklar ve Türkçe/İngilizce altyazılar.",
-      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-anime.js?v=2.0.6",
+      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-anime.js?v=2.0.13",
       "supportedTypes": [
         "movie",
         "tv"
@@ -4353,9 +4436,9 @@
     {
       "id": "nuvio-tr-hd-cizgimax",
       "name": "Nuvio TR HD · CizgiMax",
-      "version": "2.0.6",
+      "version": "2.0.13",
       "description": "Animasyon diziler (anime hariç) için bağımsız CizgiMax taraması: Türkçe dublajlı bölüm MP4 dosyaları ve online izleme. Site yanıt vermezse ana sağlayıcıdaki sonuçlar etkilenmez.",
-      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-cizgimax.js?v=2.0.6",
+      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-cizgimax.js?v=2.0.13",
       "supportedTypes": [
         "tv"
       ],
@@ -4378,9 +4461,9 @@
     {
       "id": "nuvio-tr-hd-extra-anime",
       "name": "Nuvio TR HD · Ek Anime",
-      "version": "2.0.6",
+      "version": "2.0.13",
       "description": "Anime bölümleri için ek MP4 kaynakları. Mevcut Anime sağlayıcısıyla birlikte kullanılabilir.",
-      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-extra-anime.js?v=2.0.6",
+      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-extra-anime.js?v=2.0.13",
       "supportedTypes": [
         "tv"
       ],
@@ -4403,9 +4486,9 @@
     {
       "id": "nuvio-tr-hd-goojara",
       "name": "Nuvio TR HD · Goojara",
-      "version": "2.0.6",
+      "version": "2.0.13",
       "description": "Film ve diziler için bağımsız Goojara MP4 taraması. Dönen CDN düğümleri yanıt vermezse ana sağlayıcıdaki sonuçlar etkilenmez.",
-      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-goojara.js?v=2.0.6",
+      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-goojara.js?v=2.0.13",
       "supportedTypes": [
         "movie",
         "tv"
@@ -4429,9 +4512,9 @@
     {
       "id": "nuvio-tr-hd-hdrezka",
       "name": "Nuvio TR HD · HDRezka",
-      "version": "2.0.6",
+      "version": "2.0.13",
       "description": "Film ve diziler için bağımsız HDRezka MP4 taraması (farklı boyutlar, mevcut TR/EN altyazılar). Bir CDN düğümü yanıt vermezse ana sağlayıcıdaki sonuçlar etkilenmez.",
-      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-hdrezka.js?v=2.0.6",
+      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-hdrezka.js?v=2.0.13",
       "supportedTypes": [
         "movie",
         "tv"
@@ -4455,9 +4538,9 @@
     {
       "id": "nuvio-tr-hd-fast-online",
       "name": "Nuvio TR HD · Hızlı İzle",
-      "version": "2.0.6",
+      "version": "2.0.13",
       "description": "Film, dizi ve anime için bağımsız online arama. Ana dosya araması sürerken izleme alternatifleri sunar.",
-      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-fast-online.js?v=2.0.6",
+      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-fast-online.js?v=2.0.13",
       "supportedTypes": [
         "movie",
         "tv"
@@ -4879,13 +4962,13 @@
       "id": "pedro",
       "name": "Pedro",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/pedro.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/pedro.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -4899,13 +4982,13 @@
       "id": "perona",
       "name": "Perona",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/perona.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/perona.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -4918,7 +5001,7 @@
     {
       "id": "popwatch",
       "name": "PopWatch",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Kendi scraper ağı (7 kaynak); film + dizi, SRT altyazı",
       "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/popwatch.js",
       "supportedTypes": [
@@ -4997,13 +5080,13 @@
       "id": "rayleigh",
       "name": "Rayleigh",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/rayleigh.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/rayleigh.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -5057,13 +5140,13 @@
       "id": "roger",
       "name": "Roger",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/roger.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/roger.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -5097,12 +5180,12 @@
       "id": "ryuma",
       "name": "Ryuma",
       "description": "Film",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
       ],
-      "filename": "https://izlelan.com/providers/ryuma.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/ryuma.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -5116,12 +5199,12 @@
       "id": "saul",
       "name": "Saul",
       "description": "Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/saul.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/saul.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -5221,12 +5304,12 @@
       "id": "sengoku",
       "name": "Sengoku",
       "description": "Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/sengoku.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/sengoku.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -5308,16 +5391,36 @@
       ]
     },
     {
-      "id": "shanks",
-      "name": "Shanks",
+      "id": "shakky",
+      "name": "Shakky",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/shanks.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/shakky.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
+      "id": "shanks",
+      "name": "Shanks",
+      "description": "Film • Dizi",
+      "version": "1.14.677",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://izlelan.com/providers/r/1.14.677/shanks.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -5331,13 +5434,33 @@
       "id": "shiki",
       "name": "Shiki",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/shiki.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/shiki.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
+      "id": "shiryu",
+      "name": "Shiryu",
+      "description": "Anime",
+      "version": "1.14.677",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://izlelan.com/providers/r/1.14.677/shiryu.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -5636,13 +5759,13 @@
       "id": "teach",
       "name": "Teach",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/teach.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/teach.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -5655,7 +5778,7 @@
     {
       "id": "thugtv",
       "name": "ThugTV",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Castle/Bishop/Knight sunucuları; HLS + MP4, çok dilli altyazı",
       "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/thugtv.js",
       "supportedTypes": [
@@ -5769,7 +5892,7 @@
     {
       "id": "tungtube",
       "name": "TungTube",
-      "version": "1.3.0",
+      "version": "1.5.0",
       "description": "media.tung.download (TungTube); indexer + önbellek listesi, /api/play ile hazır dosya, doğrudan MP4/MKV, codec/ses/HDR etiketleri ve ortalama Mbps, çok dilli VTT altyazı",
       "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/tungtube.js",
       "supportedTypes": [
@@ -5852,14 +5975,14 @@
       "id": "turkdizi",
       "name": "TurkDizi",
       "description": "Test Aşamasında",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "series",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/turkdizi.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/turkdizi.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -6048,16 +6171,36 @@
       "enabled": true
     },
     {
+      "id": "ultrahdfilmizle",
+      "name": "UltraHDFilmizle",
+      "description": "Film - Dizi",
+      "version": "1.0.0",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "movie",
+        "series",
+        "tv"
+      ],
+      "filename": "https://nuvio.jasoelys.workers.dev/providers/ultrahdfilmizle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "urouge",
       "name": "Urouge",
       "description": "Film • Dizi",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/urouge.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/urouge.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -6090,7 +6233,7 @@
     {
       "id": "vidbolt",
       "name": "VidBolt",
-      "version": "1.0.6",
+      "version": "1.1.0",
       "description": "1080p HLS; HLS içinde 10 dilde ses + 5 altyazı",
       "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/vidbolt.js",
       "supportedTypes": [
@@ -6110,7 +6253,7 @@
     {
       "id": "vidcloud",
       "name": "VidCloud",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/vidcloud.js",
       "supportedTypes": [
         "movie",
@@ -6158,7 +6301,7 @@
         "movie",
         "tv"
       ],
-      "enabled": true,
+      "enabled": false,
       "hasSettings": false,
       "formats": [
         "m3u8"
@@ -6166,6 +6309,28 @@
       "contentLanguage": [
         "en"
       ],
+      "author": ""
+    },
+    {
+      "id": "vidly",
+      "name": "Vidly",
+      "version": "1.0.0",
+      "description": "Vidly.pro Edge (TR dublaj tespiti) ve Zephyr (4K varyant) sunuculari; senkron TR altyazi",
+      "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/vidly.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidly.pro&sz=128",
       "author": ""
     },
     {
@@ -6229,16 +6394,16 @@
       "author": ""
     },
     {
-      "id": "vivi",
-      "name": "Vivi",
-      "description": "Anime",
-      "version": "1.14.666",
+      "id": "vista",
+      "name": "Vista",
+      "description": "Film • Dizi",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/vivi.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/vista.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -6246,6 +6411,46 @@
       "formats": [
         "m3u8",
         "mp4"
+      ]
+    },
+    {
+      "id": "vivi",
+      "name": "Vivi",
+      "description": "Anime",
+      "version": "1.14.677",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://izlelan.com/providers/r/1.14.677/vivi.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
+      "id": "vix",
+      "name": "Vix",
+      "description": "Film - Dizi",
+      "version": "1.0.0",
+      "author": "jasoelysss",
+      "supportedTypes": [
+        "movie",
+        "series",
+        "tv"
+      ],
+      "filename": "https://nuvio.jasoelys.workers.dev/providers/vix.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr"
       ]
     },
     {
@@ -7077,12 +7282,12 @@
       "id": "xebec",
       "name": "Xebec",
       "description": "Film",
-      "version": "1.14.666",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
       ],
-      "filename": "https://izlelan.com/providers/xebec.js",
+      "filename": "https://izlelan.com/providers/r/1.14.677/xebec.js",
       "enabled": true,
       "contentLanguage": [
         "tr"
@@ -7266,6 +7471,26 @@
         "mp4"
       ],
       "enabled": true
+    },
+    {
+      "id": "zephyr",
+      "name": "Zephyr",
+      "description": "Film • Dizi",
+      "version": "1.14.677",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://izlelan.com/providers/r/1.14.677/zephyr.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
     },
     {
       "id": "zipfilmizle",
