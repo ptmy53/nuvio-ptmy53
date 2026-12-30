@@ -5,10 +5,10 @@
   "shortCodeStatus": "pending-activation",
   "shortCodeNote": "Nuvio ve CloudStream, 'URL veya kısa kod' alanına yazılan tek tokeni https://cutt.ly/<kod> adresine yönlendirir. ptnuvio kodu için cutt.ly üyeliği ile özel ad oluşturulmalıdır; oluşturulana kadar bu kod 404 verir.",
   "workingShortUrl": "https://is.gd/fr3o91",
-  "workingShortUrlRedirectsTo": "https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json",
+  "workingShortUrlRedirectsTo": "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/repo.json",
   "targets": {
-    "cloudstreamRepo": "https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json",
-    "nuvioManifest": "https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/manifest.json",
-    "pluginList": "https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/plugins.json"
+    "cloudstreamRepo": "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/repo.json",
+    "nuvioManifest": "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/manifest.json",
+    "pluginList": "https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/plugins.json"
   }
 }

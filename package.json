@@ -1,9 +1,10 @@
 {
-  "name": "nuvio-plugins",
-  "version": "1.0.0",
+  "name": "nuvio-ptmy53",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "Nuvio JavaScript provider manifest and merged CloudStream extension index",
+  "license": "MIT",
+  "description": "Turkish JavaScript provider manifest for Nuvio and merged CloudStream extension index",
   "scripts": {
     "build": "node scripts/build.mjs && node scripts/build-nuvio.mjs",
     "build:cloudstream": "node scripts/build.mjs",

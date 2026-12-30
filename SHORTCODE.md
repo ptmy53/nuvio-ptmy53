@@ -1,4 +1,4 @@
-# Kısa kod
+﻿# Kısa kod
 
 Nuvio ve CloudStream'de **“URL veya kısa kod”** alanına uzun adres yerine
 kısa kod yazılabilir. Uygulama, kodu `https://cutt.ly/<kod>` adresine çözümler.
@@ -10,7 +10,7 @@ ptnuvio
 ```
 
 - Kısa kod adresi: `https://cutt.ly/ptnuvio`
-- Hedef: `https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json`
+- Hedef: `https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/repo.json`
 - Makine kaydı: [shortcode.json](shortcode.json)
 
 > **Durum:** `ptnuvio` kodu cutt.ly'de henüz oluşturulmadı (404). cutt.ly,
@@ -30,5 +30,5 @@ Bu adres `repo.json` adresine yönlenir (301). Uzun adresi yazmak da aynı
 işi görür:
 
 ```
-https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/repo.json
 ```

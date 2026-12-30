@@ -1,175 +1,262 @@
+<div align="center">
+
 # PT Nuvio Türkçe
 
-Nuvio için **yerel JavaScript sağlayıcı deposu**. Mobil, TV ve Android dahil
-Nuvio'nun tam (sideload) sürümlerinde çalışır. Sağlayıcı kodları cihazda
-Nuvio'nun kendi JavaScript motorunda çalışır; harici sunucu veya hesap gerekmez.
+**Nuvio ve CloudStream için Türkçe içerik sağlayıcıları, katalog eklentileri ve koleksiyonlar.**  
+**Turkish content providers, catalog addons and collections for Nuvio and CloudStream.**
 
-## Adresler (kopyala-yapıştır)
+<img src="https://img.shields.io/github/stars/ptmy53/nuvio-ptmy53?style=flat&label=stars&labelColor=555555&color=dfb317&logo=github&logoColor=white" alt="stars">
+<img src="https://img.shields.io/github/downloads/ptmy53/nuvio-ptmy53/total?style=flat&label=downloads&labelColor=555555&color=4c1" alt="downloads">
+<img src="https://img.shields.io/github/v/release/ptmy53/nuvio-ptmy53?style=flat&label=latest&labelColor=555555&color=007ec6" alt="latest release">
+<img src="https://img.shields.io/github/forks/ptmy53/nuvio-ptmy53?style=flat&label=forks&labelColor=555555&color=007ec6&logo=github&logoColor=white" alt="forks">
+<img src="https://img.shields.io/badge/licence-MIT-007ec6?style=flat&labelColor=555555" alt="licence MIT">
+<img src="https://img.shields.io/badge/platform-Nuvio%20%C2%B7%20Nuvio%20TV%20%C2%B7%20CloudStream-2eb851?style=flat&labelColor=555555" alt="platform Nuvio · Nuvio TV · CloudStream">
 
-**Nuvio (Mobil + TV + Android, JS manifest — 285 sağlayıcı):**
-```
-https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/manifest.json
+<img src="https://img.shields.io/badge/made%20by-ptmy53-ff69b4?style=flat&labelColor=555555" alt="made by ptmy53">
+<a href="https://github.com/ptmy53"><img src="https://img.shields.io/github/followers/ptmy53?label=Follow%20@ptmy53&style=social" alt="Follow @ptmy53 on GitHub"></a>
+
+</div>
+
+---
+
+## 🇹🇷 Türkçe
+
+### PT Nuvio Türkçe nedir?
+
+PT Nuvio Türkçe, Nuvio ve CloudStream için hazırlanmış **yerel JavaScript sağlayıcı deposu** ve **birleştirilmiş CloudStream eklenti dizinidir**. Sağlayıcı kodu cihazda Nuvio'nun kendi JavaScript motorunda çalışır; harici sunucu veya hesap gerekmez. Depo, Türkçe film, dizi, anime ve canlı TV kaynaklarını tek manifest altında toplar; upstream düzeltmeleri yeniden derleme gerektirmeden kullanıcıya ulaşır.
+
+Bu depo ayrıca katalog eklentilerini, koleksiyonları ve CloudStream `.cs3` uzantılarının birleştirilmiş dizinini içerir. İçerik barındırmaz; yalnızca üçüncü taraf sağlayıcılara bağlantı verir.
+
+### Adresler (kopyala-yapıştır)
+
+**Nuvio (Mobil + TV + Android, JS manifest — 305 sağlayıcı):**
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/manifest.json
 ```
 
 **Katalog / eklenti listesi (7 katalog eklentisi):**
-```
-https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/addons.json
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/addons.json
 ```
 
-**Koleksiyonlar:**
-```
-https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/collections.json
+**Koleksiyonlar (1 koleksiyon):**
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/collections.json
 ```
 
-**CloudStream / Nuvio TV CS3 depo (298 `.cs3` uzantısı):**
-```
-https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/plugins.json
+**CloudStream / Nuvio TV CS3 deposu (342 `.cs3` uzantısı):**
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/plugins.json
 ```
 
-**CloudStream repo manifest (alternatif):**
-```
-https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json
+**CloudStream repo manifest (önerilen):**
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/repo.json
 ```
 
-**Kısa kod:** `ptnuvio` ([SHORTCODE.md](SHORTCODE.md) / [shortcode.json](shortcode.json) — cutt.ly etkinleştirmesi bekliyor; bugün çalışan kısa adres: `https://is.gd/fr3o91`)
+**Kısa kod:** `ptnuvio` ([SHORTCODE.md](SHORTCODE.md) — cutt.ly etkinleştirmesi bekliyor; bugün çalışan kısa adres: `https://is.gd/fr3o91`)
+
+> Sayılar upstream depolarına göre haftalık güncellenir. Güncel sağlayıcı listesi için [PROVIDERS.md](PROVIDERS.md) dosyasına bakın.
 
 ### Nuvio Mobile (Android / iPhone, tam sürüm)
 
-1. **Ayarlar → İçerik ve Keşif → Eklentiler** bölümünü aç.
-2. **Depo ekle / Plugin manifest URL** alanına `manifest.json` adresini yapıştır.
-3. **Kur** de, ardından **sağlayıcıları** tek tek etkinleştir.
-4. **“Eklenti sağlayıcılarını genel olarak etkinleştir”** anahtarının açık olduğundan emin ol.
-5. Katalog eklentilerini ([ADDONS.md](ADDONS.md) listesi) ayrı manifest URL'leri olarak ekle.
+1. **Ayarlar → İçerik ve Keşif → Eklentiler** bölümünü açın.
+2. **Depo ekle / Plugin manifest URL** alanına `manifest.json` adresini yapıştırın.
+3. **Kur** deyin, ardından **sağlayıcıları** tek tek etkinleştirin.
+4. **"Eklenti sağlayıcılarını genel olarak etkinleştir"** anahtarının açık olduğundan emin olun.
+5. Katalog eklentilerini ([ADDONS.md](ADDONS.md) listesi) ayrı manifest URL'leri olarak ekleyin.
 
 ### Nuvio TV / Android TV (tam sürüm)
 
-1. **Ayarlar → İçerik ve Keşif → Eklentiler → Depo ekle** bölümünü aç.
-2. `manifest.json` adresini yapıştır (kumandayla yazmak istersen yalnızca `ptmy53/nuvio-plugins` de yeterli).
-3. Depo yüklendikten sonra sağlayıcıları aç ve **Test** ile doğrula.
-4. CS3 destekli tam sürümde CloudStream deposu olarak `repo.json` adresini ekle; katalog eklentilerini de ayrıca ekle.
+1. **Ayarlar → İçerik ve Keşif → Eklentiler → Depo ekle** bölümünü açın.
+2. `manifest.json` adresini yapıştırın (kumandayla yazmak için `ptmy53/nuvio-ptmy53` yeterlidir).
+3. Depo yüklendikten sonra sağlayıcıları açın ve **Test** ile doğrulayın.
+4. CS3 destekli tam sürümde CloudStream deposu olarak `repo.json` adresini ekleyin; katalog eklentilerini de ayrıca ekleyin.
 
-> Mağaza (Play Store / App Store) sürümlerinde eklentiler tamamen kapalıdır.
-> GitHub Releases üzerinden kurulan **tam/sideload** sürüm gerekir.
+> Mağaza (Play Store / App Store) sürümlerinde eklentiler kapalıdır. GitHub Releases üzerinden kurulan **tam/sideload** sürüm gerekir.
 
-## Kapsam
+### CloudStream
+
+**Eklentiler → Depo ekle** yoluna `repo.json` adresini yapıştırın:
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/repo.json
+```
+
+CloudStream `repo.json` manifestini okur ve `pluginLists` üzerinden `plugins.json` listesini çeker. `plugins.json` adresini doğrudan yapıştırmak "Depo bulunamadı" hatasına yol açar.
+
+### Kapsam
 
 | | |
 |---|---|
-| Nuvio JS sağlayıcısı | **285** (kataloglar ve canlı TV/M3U dahil) |
-| JS kaynak girdisi | 20 |
-| Katalog eklentisi | 7 |
-| Koleksiyon | 1 |
-| CloudStream `.cs3` uzantısı | 298 |
-| Cihazda kayıtlı depo (yedek) | 20 + 4 eklenti |
-| Platform | Nuvio Mobile, Nuvio TV, Android TV (tam sürüm) |
+| Nuvio JS sağlayıcısı | **305** (film, dizi, anime, canlı TV/M3U dahil) |
+| Katalog eklentisi | **7** |
+| Koleksiyon | **1** |
+| CloudStream `.cs3` uzantısı | **342** benzersiz kayıt |
+| Platform | Nuvio Mobile, Nuvio TV, Android TV (tam sürüm), CloudStream |
 | Dil | Türkçe ağırlıklı |
 | Format | HLS / M3U8 / MP4 / MKV |
+| Güncelleme | Haftalık otomatik (GitHub Actions) |
 
-Sağlayıcıların tam listesi: **[PROVIDERS.md](PROVIDERS.md)**
+Sağlayıcıların tam listesi: **[PROVIDERS.md](PROVIDERS.md)**  
+Katalog eklentileri: **[ADDONS.md](ADDONS.md)** / **[addons.json](addons.json)** / **[collections.json](collections.json)**  
+Kısa kod ayrıntıları: **[SHORTCODE.md](SHORTCODE.md)**
 
-Katalog eklentileri, koleksiyonlar ve cihazda kayıtlı tüm depolar:
-**[ADDONS.md](ADDONS.md)** / **[addons.json](addons.json)** /
-**[collections.json](collections.json)** /
-**[backup/nuvio-device-repos.json](backup/nuvio-device-repos.json)**
+### Neden iki farklı sağlayıcı sayısı var?
 
-### Kaynaklar ve lisanslar
+- `manifest.json` içindeki **305** kayıt Nuvio'nun cihazda çalıştırdığı yerel JavaScript sağlayıcılarıdır; Nuvio Mobile, Nuvio TV ve Android TV tam sürümünde çalışır.
+- `plugins.json` içindeki **342** kayıt CloudStream için derlenmiş `.cs3` uzantılarıdır; yalnızca CloudStream'de ve CS3 yükleyicisi olan Nuvio TV Android tam sürümünde kullanılabilir. Nuvio Mobile `.cs3` çalıştıramaz.
 
-| Depo | Seçilen | Lisans |
-|---|---:|---|
-| [falsisdev/anthology](https://github.com/falsisdev/anthology) | 36 | GPL-3.0 |
-| [csprofesor/csnuvio](https://github.com/csprofesor/csnuvio) | 18 | belirtilmemiş |
-| [mooncrown04/nuviotr](https://github.com/mooncrown04/nuviotr) | 10 | belirtilmemiş |
-| [fmustafayaman/turkish-nuvio](https://github.com/fmustafayaman/turkish-nuvio) | 2 | GPL-3.0 |
-| [F0Rextasy/bigbullapp-cs](https://github.com/F0Rextasy/bigbullapp-cs) | 99 | MIT |
-| [Wekmed/nuvio](https://github.com/Wekmed/nuvio) | 7 | belirtilmemiş |
-| [mhr-1453/nuvio-mhr-1453](https://github.com/mhr-1453/nuvio-mhr-1453) | 5 | belirtilmemiş |
-| [re-cox/cloudstream-dizi-repo](https://github.com/re-cox/cloudstream-dizi-repo) | 1 | belirtilmemiş |
-| [manitux-app/nuvio-test-plugins](https://github.com/manitux-app/nuvio-test-plugins) | 2 | belirtilmemiş |
-| [ayruki (izlelan)](https://izlelan.com/manifest.json) | 38 | belirtilmemiş |
-| [patr0nq/nuvioaddons](https://github.com/patr0nq/nuvioaddons) | 11 | belirtilmemiş |
-| [Wiojelt/Nuvio-Addons](https://github.com/Wiojelt/Nuvio-Addons) | 27 | belirtilmemiş |
-| [justemir84/nuvio-dexter-plugin](https://github.com/justemir84/nuvio-dexter-plugin) | 17 | belirtilmemiş |
-| [jasoelys](https://nuvio.jasoelys.workers.dev/manifest.json) | 0 | belirtilmemiş |
-| [burhanb3/nuvio-tr-hd](https://github.com/burhanb3/nuvio-tr-hd) · [manifest](https://burhanb3.github.io/nuvio-tr-hd/manifest.json) | 7 | belirtilmemiş |
-| [onrcvndev/nuvio-plugin-tr](https://github.com/onrcvndev/nuvio-plugin-tr) | 3 | belirtilmemiş |
-| [tvmatik/nuviotr-live](https://github.com/tvmatik/nuviotr-live) | 2 | belirtilmemiş |
-| **Toplam** | **285** | |
+Bu depo sağlayıcı kodlarını kopyalamaz; `manifest.json` her sağlayıcıyı kendi kaynak deposundaki güncel dosyaya mutlak URL ile bağlar. Kaynaklardaki filtreler kaldırılmıştır; canlı TV kataloğu ve M3U listeleri de manifest içindedir. Canlı kataloglar aramada gecikme yaratabilir; ilgili sağlayıcıları Nuvio arayüzünden kapatabilirsiniz.
 
-Bu depo sağlayıcı kodlarını kopyalamaz; `manifest.json` her sağlayıcıyı kendi
-kaynak deposundaki güncel dosyaya mutlak URL ile bağlar. Böylece upstream
-düzeltmeleri yeniden derleme gerektirmeden kullanıcıya ulaşır. Tüm kaynaklardaki
-filtreler kaldırılmıştır; canlı TV kataloğu (`anthology_tv`) ve M3U listeleri de
-manifest içindedir. Canlı kataloglar aramada gecikme yaratabilir; istersen ilgili
-sağlayıcıları Nuvio arayüzünden kapatabilirsin.
-
-Kaynak listelerinden biri:
-[NuvioTR/nuvio-tr-repos](https://github.com/NuvioTR/nuvio-tr-repos).
-
-## Aynı depodaki CloudStream dizini
-
-`plugins.json`, on sekiz CloudStream deposunun birleştirilmiş hâlidir (696 kayıt
-→ 298 benzersiz `.cs3` uzantısı). Yalnızca CloudStream'de ve CS3 yükleyicisi olan
-Nuvio TV Android tam sürümünde kullanılabilir; **Nuvio Mobile `.cs3` çalıştıramaz**.
-
-| Kaynak | Kayıt |
-|---|---:|
-| PLT Stream | 5 |
-| Manitux CS Plugins | 9 |
-| BTVault | 31 |
-| CloudStreamHub | 25 |
-| Personal CloudStream | 25 |
-| Kekik CloudStream (feroxx) | 37 |
-| Nik CloudStream (nikyokki) | 52 |
-| Sinetech (GitLatte) | 12 |
-| Bushido (Bushidotv) | 9 |
-| BlackHope CloudStream Plugins | 13 |
-| CS Kraptor (aytzey) | 48 |
-| WioSinema CS | 43 |
-| TurkSinema CS | 118 |
-| WioKids CS | 11 |
-| WioAnime CS | 10 |
-| MRC CS | 73 |
-| NeO CS | 37 |
-| BigBullApp CS | 138 |
-| **Toplam** | **696 kayıt → 298 sağlayıcı** (113 mükerrer ayıklanmış) |
-
-CloudStream: **Eklentiler → Depo ekle** yoluna `plugins.json` adresini değil,
-`repo.json` adresini yapıştır (`https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json`).
-CloudStream `repo.json` manifestini okur ve içindeki `pluginLists` üzerinden
-`plugins.json` listesini çeker. `plugins.json` adresini doğrudan yapıştırmak
-“Depo bulunamadı” hatasına yol açar.
-
-## En fazla kaynak için (önerilen)
-
-- **Nuvio Mobile (Android/iOS):** `manifest.json` ekle (285 JS sağlayıcı). Mobile yalnızca bunu çalıştırır.
-- **Nuvio TV / Android TV tam sürüm:** `manifest.json` + `plugins.json` + katalog eklentileri.
-
-## Neden 298 değil 285 sağlayıcı?
-
-`plugins.json` içindeki 298 kayıt derlenmiş CloudStream uzantısıdır (`.cs3`).
-Nuvio Mobile yalnızca JavaScript sağlayıcı çalıştırdığı için bu dosyalar orada
-kullanılamaz. Bu depodaki `manifest.json`, Türkçe siteler için mevcut/portlanmış
-Nuvio JavaScript sağlayıcılarını bir araya getirir (CloudStream Kotlin
-kaynaklarının JS karşılıkları dahil). JavaScript portu bulunmayan CloudStream
-uzantıları yalnızca CS3 destekli istemcilerde (`plugins.json`) kalır.
-
-## Yeniden üretme
+### Yeniden üretme
 
 ```bash
-npm run build            # plugins.json + manifest.json + PROVIDERS.md
-npm run build:nuvio      # yalnızca Nuvio manifesti
-npm run build:cloudstream # yalnızca CloudStream dizini
-npm run build:offline    # CloudStream dizinini son önbellekten üret
-npm run validate         # yapı + tüm sağlayıcı URL'lerini doğrula
-npm run test             # yeni provider'ları gerçek getStreams ile test et
+npm run build              # plugins.json + manifest.json + PROVIDERS.md
+npm run build:nuvio        # yalnızca Nuvio manifesti
+npm run build:cloudstream  # yalnızca CloudStream dizini
+npm run build:offline      # CloudStream dizinini son önbellekten üret
+npm run validate           # yapı + tüm sağlayıcı URL'lerini doğrula
+npm run test               # yeni sağlayıcıları gerçek getStreams ile test et
 ```
 
-`.github/workflows/rebuild.yml` her hafta kaynakları yeniler ve değişiklikleri
-otomatik commit eder.
+`.github/workflows/rebuild.yml` her hafta kaynakları yeniler ve değişiklikleri otomatik commit eder.
 
-## Yasal not
+### Sürüm notları
 
-Bu depo hiçbir video içeriği barındırmaz ve hiçbir kaynağa erişim sağlamaz.
-Sağlayıcı kodları ilgili yazarlara aittir ve kendi lisanslarına tabidir. Kaynak
-sitelerin kullanım koşullarına ve bulunduğun ülkenin telif mevzuatına uymak
-kullanıcının sorumluluğundadır.
+Sürüm değişiklikleri **[Releases](https://github.com/ptmy53/nuvio-ptmy53/releases)** sayfasında yayınlanır.
+
+### Lisans
+
+MIT — ayrıntılar için [LICENSE](./LICENSE) dosyasına bakın. Sağlayıcı kodları ilgili yazarlara aittir ve kendi lisanslarına tabidir.
+
+### Yasal not
+
+Bu depo hiçbir video içeriği barındırmaz ve hiçbir kaynağa erişim sağlamaz. Sağlayıcı kodları ilgili yazarlara aittir. Kaynak sitelerin kullanım koşullarına ve bulunduğunuz ülkenin telif mevzuatına uymak kullanıcının sorumluluğundadır.
+
+---
+
+## 🇬🇧 English
+
+### What is PT Nuvio Türkçe?
+
+PT Nuvio Türkçe is a **local JavaScript provider repository** for Nuvio and a **merged CloudStream extension index**. Provider code runs on the device inside Nuvio's own JavaScript engine; no external server or account is required. The repository collects Turkish movie, series, anime and live TV sources under a single manifest so upstream fixes reach users without rebuilding.
+
+The repository also includes catalog addons, collections and a merged index of CloudStream `.cs3` extensions. It hosts no content; it only links to third-party providers.
+
+### URLs (copy & paste)
+
+**Nuvio (Mobile + TV + Android, JS manifest — 305 providers):**
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/manifest.json
+```
+
+**Catalog / addon list (7 catalog addons):**
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/addons.json
+```
+
+**Collections (1 collection):**
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/collections.json
+```
+
+**CloudStream / Nuvio TV CS3 repository (342 `.cs3` extensions):**
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/plugins.json
+```
+
+**CloudStream repo manifest (recommended):**
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/repo.json
+```
+
+**Short code:** `ptnuvio` ([SHORTCODE.md](SHORTCODE.md) — waiting for cutt.ly activation; working short URL today: `https://is.gd/fr3o91`)
+
+> Counts are refreshed weekly from upstream repositories. See [PROVIDERS.md](PROVIDERS.md) for the live provider list.
+
+### Nuvio Mobile (Android / iPhone, full version)
+
+1. Open **Settings → Content & Discovery → Addons**.
+2. Paste the `manifest.json` URL into **Add repository / Plugin manifest URL**.
+3. Tap **Install**, then enable the **providers** one by one.
+4. Make sure **"Enable plugin providers globally"** is switched on.
+5. Add the catalog addons (see [ADDONS.md](ADDONS.md)) as separate manifest URLs.
+
+### Nuvio TV / Android TV (full version)
+
+1. Open **Settings → Content & Discovery → Addons → Add repository**.
+2. Paste the `manifest.json` URL (typing with the remote: `ptmy53/nuvio-ptmy53` is enough).
+3. After the repository loads, enable providers and verify with **Test**.
+4. On the CS3-enabled full version, add `repo.json` as a CloudStream repository and add catalog addons separately.
+
+> Addons are disabled in store (Play Store / App Store) builds. The **full/sideload** build installed from GitHub Releases is required.
+
+### CloudStream
+
+Add the `repo.json` URL in **Addons → Add repository**:
+
+```text
+https://raw.githubusercontent.com/ptmy53/nuvio-ptmy53/main/repo.json
+```
+
+CloudStream reads the `repo.json` manifest and fetches the `plugins.json` list through its `pluginLists`. Pasting `plugins.json` directly results in a "Repository not found" error.
+
+### Scope
+
+| | |
+|---|---|
+| Nuvio JS providers | **305** (movies, series, anime, live TV/M3U included) |
+| Catalog addons | **7** |
+| Collections | **1** |
+| CloudStream `.cs3` extensions | **342** unique entries |
+| Platform | Nuvio Mobile, Nuvio TV, Android TV (full version), CloudStream |
+| Language | Mostly Turkish |
+| Formats | HLS / M3U8 / MP4 / MKV |
+| Updates | Weekly automatic (GitHub Actions) |
+
+Full provider list: **[PROVIDERS.md](PROVIDERS.md)**  
+Catalog addons: **[ADDONS.md](ADDONS.md)** / **[addons.json](addons.json)** / **[collections.json](collections.json)**  
+Short code details: **[SHORTCODE.md](SHORTCODE.md)**
+
+### Why are there two different provider counts?
+
+- The **305** entries in `manifest.json` are local JavaScript providers Nuvio runs on the device; they work on Nuvio Mobile, Nuvio TV and the Android TV full build.
+- The **342** entries in `plugins.json` are compiled `.cs3` extensions for CloudStream; they only work in CloudStream and the CS3-enabled Nuvio TV Android full build. Nuvio Mobile cannot run `.cs3` files.
+
+This repository does not copy provider code; `manifest.json` links every provider to the current file in its own upstream repository by absolute URL. Filters from the upstream lists are removed; the live TV catalog and M3U lists are included in the manifest. Live catalogs may slow down search; you can disable the relevant providers in the Nuvio interface.
+
+### Rebuilding
+
+```bash
+npm run build              # plugins.json + manifest.json + PROVIDERS.md
+npm run build:nuvio        # Nuvio manifest only
+npm run build:cloudstream  # CloudStream index only
+npm run build:offline      # build the CloudStream index from the last cache
+npm run validate           # validate structure + all provider URLs
+npm run test               # test new providers with real getStreams calls
+```
+
+`.github/workflows/rebuild.yml` refreshes sources every week and commits the changes automatically.
+
+### Release notes
+
+Version changes are published on the **[Releases](https://github.com/ptmy53/nuvio-ptmy53/releases)** page.
+
+### License
+
+MIT — see [LICENSE](./LICENSE) for details. Provider code belongs to its respective authors and is subject to their own licenses.
+
+### Legal notice
+
+This repository hosts no video content and provides no access to any source. Provider code belongs to its respective authors. Complying with the terms of use of source sites and the copyright laws of your country is the user's responsibility.
